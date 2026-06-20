@@ -1,0 +1,102 @@
+[2025-09-28 06:51:06] SMTP ERROR: SMTP AUTH not supported: 250-SIZE 35882577
+
+To: test1759035065@example.com
+Subject: Verify Your JobHive Account
+---
+[2025-09-28 06:51:06] EMAIL LOGGED (SMTP Failed)
+To: test1759035065@example.com
+Subject: Verify Your JobHive Account
+Body: 
+    <!DOCTYPE html>
+    <html>
+    <head>
+        <meta charset='UTF-8'>
+        <style>
+            body { font-family: Arial, sans-serif; line-height: 1.6; color: #333; }
+            .contai...
+---
+[2025-09-28 07:03:04] SMTP ERROR: SMTP AUTH not supported: 250-SIZE 35882577
+
+To: debug1759035782@example.com
+Subject: Verify Your JobHive Account
+---
+[2025-09-28 07:03:04] EMAIL LOGGED (SMTP Failed)
+To: debug1759035782@example.com
+Subject: Verify Your JobHive Account
+Body: 
+    <!DOCTYPE html>
+    <html>
+    <head>
+        <meta charset='UTF-8'>
+        <style>
+            body { font-family: Arial, sans-serif; line-height: 1.6; color: #333; }
+            .contai...
+---
+[2025-09-28 07:04:42] SMTP ERROR: SMTP AUTH not supported: 250-SIZE 35882577
+
+To: toilanguyenphuong@gmail.com
+Subject: Verify Your JobHive Account
+---
+[2025-09-28 07:04:42] EMAIL LOGGED (SMTP Failed)
+To: toilanguyenphuong@gmail.com
+Subject: Verify Your JobHive Account
+Body: 
+    <!DOCTYPE html>
+    <html>
+    <head>
+        <meta charset='UTF-8'>
+        <style>
+            body { font-family: Arial, sans-serif; line-height: 1.6; color: #333; }
+            .contai...
+---
+[2025-09-28 07:07:31] SMTP ERROR: SMTP AUTH not supported: 250-SIZE 35882577
+
+To: test1759036049@example.com
+Subject: Verify Your JobHive Account
+---
+[2025-09-28 07:07:31] EMAIL LOGGED (SMTP Failed)
+To: test1759036049@example.com
+Subject: Verify Your JobHive Account
+Body: 
+    <!DOCTYPE html>
+    <html>
+    <head>
+        <meta charset='UTF-8'>
+        <style>
+            body { font-family: Arial, sans-serif; line-height: 1.6; color: #333; }
+            .contai...
+---
+[2025-09-28 07:07:57] SMTP ERROR: SMTP AUTH not supported: 250-SIZE 35882577
+
+To: simple1759036075@example.com
+Subject: Verify Your JobHive Account
+---
+[2025-09-28 07:07:57] EMAIL LOGGED (SMTP Failed)
+To: simple1759036075@example.com
+Subject: Verify Your JobHive Account
+Body: 
+    <!DOCTYPE html>
+    <html>
+    <head>
+        <meta charset='UTF-8'>
+        <style>
+            body { font-family: Arial, sans-serif; line-height: 1.6; color: #333; }
+            .contai...
+---
+[2025-09-28 07:18:00] SMTP ERROR: SMTP AUTH not supported: 250-SIZE 35882577
+
+To: aronia23.game@gmail.com
+Subject: Verify Your JobHive Account
+---
+[2025-09-28 07:18:00] EMAIL LOGGED (SMTP Failed)
+To: aronia23.game@gmail.com
+Subject: Verify Your JobHive Account
+Body: 
+    <!DOCTYPE html>
+    <html>
+    <head>
+        <meta charset='UTF-8'>
+        <style>
+            body { font-family: Arial, sans-serif; line-height: 1.6; color: #333; }
+            .contai...
+---

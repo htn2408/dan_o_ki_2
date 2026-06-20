@@ -1,0 +1,62 @@
+JobHive - Job Listing Website Requirements
+
+Functional Requirements:
+1. Job Catalog Display
+   - Homepage displays job opportunities grouped into categories (IT & Software, Marketing, Finance, Healthcare, Government & Public Sector)
+   - Each job card shows: Job title, Company name, Location, Salary (if available), Experience level, Apply Now (UI only)
+
+2. Search Functionality
+   - Search jobs by: Keywords, Company name, Job ID (optional)
+
+3. Sorting and Filtering
+   - Sorting: Date posted (Newest first), Salary (High to Low), Relevance
+   - Filtering: Job Category, Experience Level, Job Type (Full-time, Part-time, Internship, Contract), Location, Remote/Onsite, Industry/Sector (optional)
+
+4. Job Detail Page
+   - Detailed job description with: Title, Description, Company details, Skills, Salary, Perks, Application deadline, Apply Now (UI only)
+
+5. Apply Now Form (UI Only)
+   - Fields: Name, Email, Resume (file input), Cover Letter (textarea)
+   - On submit: Show confirmation modal
+
+6. Save Jobs (UI Only)
+   - Bookmark icon to save jobs
+   - Saved jobs section to view
+
+7. Feedback Form
+   - Rate website (1-5 stars UI)
+   - Feedback textarea
+
+8. Contact Us Page
+   - Office address, Email address, Optional Google Maps embedded
+
+Non-Functional Requirements:
+- Safe to use (no malicious downloads)
+- Accessibility (clear fonts, UI elements, navigation)
+- User-friendliness (easy navigation)
+- Operability (reliable, efficient)
+- Performance (minimal load time, smooth navigation)
+- Scalability (support many users)
+- Availability (24/7 uptime)
+- Compatibility (latest browsers, devices)
+
+Technical Considerations:
+Hardware:
+- Intel i5/i7 or higher, 8GB RAM, 500GB HDD, SVGA, Mouse/Keyboard
+
+Software/Tools:
+- Frontend: HTML5, CSS3, Bootstrap (optional), JavaScript, jQuery, Angular/React, XML
+- IDE: VS Code/Notepad++/other editors
+- Data Store: JSON/TXT
+- Local Testing: XAMPP
+
+Project Deliverables:
+- Problem Definition
+- Design Specifications
+- Flowcharts, Data Flow Diagrams
+- Test Data (if any)
+- Installation Instructions (if any)
+- Zip file with source code + ReadMe
+- Documentation (no source code inside)
+- Demo video (.mp4)
+- Optional live URL
